@@ -14,21 +14,8 @@ So, despite my initial hesitance to release this project to the public, I eventu
 
 If you're a person who came here to actually *use* FictionDL and are not simply a company looking through my portfolio, you probably just skipped all of that to get to this next bit 😉
 
-## Supported Sites
-* [Ao3](http://www.archiveofourown.org)
-* [FanFiction.net](https://www.fanfiction.net)
-* [FictionHunt](http://www.fictionhunt.com)
-* [MuggleNet Fanfiction](http://fanfiction.mugglenet.com)\*
-* [SIYE (Sink Into Your Eyes)](http://siye.co.uk)
-* [The Broom Cupboard (NSFW)](http://www.thebroomcupboard.net)\*
+## [[Supported Sites]]
 
-\* indicates that FictionDL supports logging in to a site, see [[Login Support|Login Support]] for more details.
-
-If you don't see your favorite site here, you can request it by creating an issue titled with the site name as the title, the `New Site` tag, and include a URL to the site in the description.  
-Please ***SEARCH*** through the issues first to make sure there isn't already a request for that site.  
-Also, please understand that this is, and always will be, a side project of mine. So yes, I absolutely will say no sometimes (if the site is Harry Potter-related, I'm much more likely to say yes 😉).  
-
-If you're java-savvy and want to add support for a site yourself, see [[Contributing]].
 
 ## Features
 * Can be run as either a [[CLI-based app|CLI]] or a GUI-based app
