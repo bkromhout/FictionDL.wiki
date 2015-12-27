@@ -5,7 +5,8 @@ Instead, it should be text that is formatted using HTML tags such as `<b>`, `<em
 
 Here's an example. Say you have this text on a webpage:
 
-> This is a normal line followed by an extra line break  
->  
+> This is a normal line followed by an extra line break
+
 > **This is bold text.**, and *this is italic text*  
-> There's a horizontal rule after this line.<hr/>
+> There's a horizontal rule after this line.<hr>
+> <u>This text is underlined</u>

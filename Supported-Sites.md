@@ -9,7 +9,7 @@ As of this time, FictionDL supports downloading stories from the following websi
 * [SIYE (Sink Into Your Eyes)](http://siye.co.uk)
 * [The Broom Cupboard (NSFW)](http://www.thebroomcupboard.net)\*
 
-<small>\* FictionDL supports logging in to this site, see [[Login Support|Login Support]] for more details.  
+<small>\* FictionDL supports logging in to this site, see [[Login Support]] for more details.  
 \*\* FictionDL doesn't actually scrape and parse the HTML for this site, it just downloads the site-provided ePub file.</small>
 
 If you don't see your favorite site here, you can request it by creating an issue with the site name as the title and the `New Site` tag. Include a URL to the site in the description.  

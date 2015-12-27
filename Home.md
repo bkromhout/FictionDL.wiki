@@ -1,29 +1,25 @@
 # FictionDL
 ##### A fan-fiction downloader which tries to be simple, yet flexible.
 
-## History
-I originally created FictionDL to download stories off of FictionHunt.  
-The first time it was "working", it was little more than a simple HTML scraper CLI tool which saved HTML files.  
-Now, it supports multiple sites, has a GUI (though I still prefer the CLI version), and saves stories as ePub files 😃
+## Usage
+**You need Java 8 installed to run FictionDL.**
 
-So while this started as a little personal project simply meant to help me fuel a guilty pleasure, I've enjoyed using it to try things.  
-For example, this project is my first real exploration into and application of [RxJava](https://github.com/ReactiveX/RxJava), which I've really grown to enjoy using.  
-I've also gained additional experience working with and manipulating HTML/XHTML, as well as a variety of other areas of Java which I don't usually have the need to venture too deeply into (Creating a jar which can serve a CLI and JavaFX version of the app is probably the most notable).
+Basic usage of FictionDL is simple; you create a plaintext file with links to stories from [Supported Sites](../../wiki/Supported-Sites), one per line, and tell FictionDL where that file is. It will download those stories and save them as ePub files.
 
-So, despite my initial hesitance to release this project to the public, I eventually decided that I shouldn't miss a chance to showcase some of my code just because the FictionDL's purpose is rather personal/potentially embarrassing for me.
-
-If you're a person who came here to actually *use* FictionDL and are not simply a company looking through my portfolio, you probably just skipped all of that to get to this next bit 😉
+It can be run as a CLI app by running `java -jar FictionDL-{version}.jar`, or as a GUI app by double-clicking the jar (Or, if you're feeling really adventurous, you can run the CLI app with the `-g`/`--gui` option).  
+For help with the CLI app, run it with the `-?`/`--help` command.
 
 ## [[Supported Sites]]
 
-
 ## Features
-* Can be run as either a [[CLI-based app|CLI]] or a GUI-based app
+* Can be run as either a CLI-based app or a GUI-based app
 * Stories are downloaded and saved as ePub files
 * Sites which need it have cookie-based [[login support|Login Support]]
 * The [[local fics|Local Fics]] feature lets you create stories from HTML-formatted text files on your computer
 
-## Nerdy Stuff
+## [[History and Motivation]]
+
+## Nerd Stuff
 For those who like these kinds of details
 #### Java Libraries
 * [JSoup](https://github.com/jhy/jsoup)

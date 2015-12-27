@@ -1,7 +1,8 @@
 # storyinfo.json
 The `storyinfo.json` file is how FictionDL knows what your local story's details are. It is required to be present in a local fic's folder, and FictionDL will ignore your local fic if it isn't there.
 
-As the filename implies, the contents are in JSON format. Here's an example of a correctly formatted `storyinfo.json` file:
+As the filename implies, the contents are in JSON format.  
+Here's an example of a correctly formatted `storyinfo.json` file:
 
 ```json
 {
