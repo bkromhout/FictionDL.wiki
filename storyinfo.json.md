@@ -9,7 +9,7 @@ As the filename implies, the contents are in JSON format. Here's an example of a
         "title": "Cool Fic Title",
         "author": "CoolAuthor55",
         "url": "http://fakestorysite.fake/coolstorybro",
-        "summary": "This is a very cool fic and this very cool summary proves that!",
+        "summary": "This is a cool fic and this cool summary proves that!",
         "series": "The best series around",
         "ficType": "Cool Fandom > Cool Stories",
         "warnings": "Awesome-Overload-warning",
