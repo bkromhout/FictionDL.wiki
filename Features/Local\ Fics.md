@@ -1,4 +1,4 @@
-# Local Fics #
+# Local Fics
 FictionDL can generate ePubs from a local folder that contains some specific files in it. This obviously isn't as convenient or easy as simply supplying a URL and telling it to "Go" is, but I'm only one person, and FictionDL most likely doesn't (and won't 😉) support every site you want it to.
 
 So, if there's a story on a site that FictionDL doesn't support, but which you can access the HTML source for, here's how you can go about making it into a nice ePub using FictionDL (Oh, and by the way, see the disclaimer down at the bottom of this page before contacting me please!):
@@ -11,13 +11,13 @@ So, if there's a story on a site that FictionDL doesn't support, but which you c
     * You can also have an arbitrary number of additional chapter files, all of which must be named in in the same `#.html` format
 4. Once you've done all of this, *then* you can run FictionDL. If you did it right, then *hopefully* it should work!
 
-## The storyinfo.json File ##
+## The storyinfo.json File
 See the [[storyinfo.json]] page for more information.
 
-## Chapter HTML files ##
-See the [[Chapter HTML Files]] page for more information.
+## Chapter HTML files
+See the [[Chapter HTML Files|Chapter\ HTML\ Files]] page for more information.
 
-## Disclaimer ##
+## Disclaimer
 I've tried to make this as easy as possible, but keep in mind that I made this project for my own personal usage.
 
 While I *tried* to make this feature as easy to use as possible, the honest truth is that users need to know at least a little bit about how HTML works in order to get this to behave and actually function correctly.  

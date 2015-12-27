@@ -3,8 +3,7 @@ The `storyinfo.json` file is how FictionDL knows what your local story's details
 
 As the filename implies, the contents are in JSON format. Here's an example of a correctly formatted `storyinfo.json` file:
 
-```
-#!json
+```json
 {
     "info": {
         "title": "Cool Fic Title",
@@ -34,7 +33,7 @@ As the filename implies, the contents are in JSON format. Here's an example of a
 }
 ```
 
-## The Specifics ##
+## The Specifics
 Now, while I've tried to keep the structure requirements for `storyinfo.json` files as flexible as possible, here are the things you need to know:
 
 * You **MUST** include the `"meta"` object, with the same contents as shown above! FictionDL will completely refuse to touch your local fic if you do not.
@@ -57,8 +56,7 @@ Now, while I've tried to keep the structure requirements for `storyinfo.json` fi
 
 I've included an empty `storyinfo.json` below for you. As stated above, you must have a title and author string, but the rest of the elements are set in such a way that they won't be added to the title page if you don't change them.
 
-```
-#!json
+```json
 {
     "info": {
         "title": "title",

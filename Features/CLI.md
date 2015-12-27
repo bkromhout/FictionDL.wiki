@@ -1,3 +1,3 @@
-# Running as a CLI App #
+# Running as a CLI App
 
 TODO
