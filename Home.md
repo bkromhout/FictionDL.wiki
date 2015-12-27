@@ -34,7 +34,7 @@ If you're java-savvy and want to add support for a site yourself, see [[Contribu
 * Can be run as either a [[CLI-based app|CLI]] or a GUI-based app
 * Stories are downloaded and saved as ePub files
 * Sites which need it have cookie-based [[login support|Login Support]]
-* The [[local fics|Local Fics)]] feature lets you create stories from HTML-formatted text files on your computer
+* The [[local fics|Local Fics]] feature lets you create stories from HTML-formatted text files on your computer
 
 ## Nerdy Stuff
 For those who like these kinds of details
