@@ -15,7 +15,7 @@ So, if there's a story on a site that FictionDL doesn't support, but which you c
 See the [[storyinfo.json]] page for more information.
 
 ## Chapter HTML files
-See the [[Chapter HTML Files|Chapter\ HTML\ Files]] page for more information.
+See the [[Chapter HTML Files]] page for more information.
 
 ## Disclaimer
 I've tried to make this as easy as possible, but keep in mind that I made this project for my own personal usage.
