@@ -10,7 +10,7 @@ Here's an example of a correctly formatted `storyinfo.json` file:
         "title": "Tropes Town Troubles",
         "author": "Rick Astley",
         "url": "http://fakestorysite.fake/coolstorybro",
-        "summary": "Gary Stu was just your normal, everyday, absolutely perfect young male. When his best friend Larry Blue goes off the deep end, what will happen? And where is Mary?",
+        "summary": "Gary Stu was just your normal, everyday, absolutely perfect guy. But when his best friend Larry Blue goes off the deep end, what will happen? And where is Mary?",
         "series": "CrackFics",
         "ficType": "Parody",
         "warnings": "May cause groaning and eye rolling",
