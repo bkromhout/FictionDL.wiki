@@ -40,13 +40,12 @@ Now, while I've tried to keep the structure requirements for `storyinfo.json` fi
 * You **MUST** include the `"meta"` object, with the same contents as shown above! FictionDL will completely refuse to touch your local fic if you do not.
 * You also **MUST** include the `"info"` object, for rather obvious reasons.
 * Within the `"info"` object, you:
-    * **MUST** include both the `"title"` and `"author"` strings, and they **must not** be null or empty.  
+    * **MUST** include both the `"title"` and `"author"` strings, and they **must not** be null or empty.
     * *Can* exclude any of the other elements in the `"info"` object (or, set them to `null`/`""`/`-1`), and then they won't be on the title page.
     * Can use basic HTML tags in the `"summary"` string. The summary string will be run through some extra cleaning steps to help this work.  
     (By "basic" I mean things like `<i>`, `<b>`, `<u>`, `<br>` etc; *Not* things like `<h1>`, `<table>`, or something silly like `<blink>`)
     * Should not use HTML tags in any of the other string elements. FictionDL doesn't do extra cleaning for them, so you're much more likely to end up with a broken ePub.
     * Can use a different date format if you want to, the date strings aren't parsed or anything.
-    * Should *please* notice that `"wordCount"` is a number, not a string 👍
     * Could add other elements not shown here, but they will be ignored!
 * You don't *have* to include the `"chapterTitles"` object. Here's how it works:
     * You can specify a title for the chapter whose content is in `#.html` by adding an element that looks like `"#": "[title]",` to `"chapterTitles"`. The title should be *plain-text only*.
