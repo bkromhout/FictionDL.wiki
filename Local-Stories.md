@@ -4,8 +4,8 @@ FictionDL can generate ePubs from a local folder that contains some specific fil
 So, if there's a story on a site that FictionDL doesn't support, but which you can access the HTML source for, here's how you can go about making it into a nice ePub using FictionDL (Oh, and by the way, see the disclaimer down at the bottom of this page before contacting me please!):
 
 1. Create a folder (let's call it `TestFic`) in the same location as your url input file.
-2. In your url input file add a line like this: `@fdl:dirbook=TestFic`.  
-Note that this line consists of a special bit of text (`@fdl:dirbook=`) followed by the name of the folder that we created (`TestFic`).
+2. In your url input file add a line like this: `@fdl:ls=TestFic`.  
+Note that this line consists of a special bit of text (`@fdl:ls=`) followed by the name of the folder that we created (`TestFic`).
 3. You need to have some specific stuff in a local story folder for FictionDL to create an ePub for you:
     * You **must** have a file called `storyinfo.json` (the format of which is shown below)
     * You **must** have a file called `1.html`, which will contain the HTML content that you wish to be used as the content of the first chapter (a bit more detail on this below too)
