@@ -7,25 +7,25 @@ Here's an example of a correctly formatted `storyinfo.json` file:
 ```json
 {
     "info": {
-        "title": "Cool Story Title",
-        "author": "CoolAuthor55",
+        "title": "Tropes Town Troubles",
+        "author": "Rick Astley",
         "url": "http://fakestorysite.fake/coolstorybro",
-        "summary": "This is a cool story and this cool summary proves that!",
-        "series": "The best series around",
-        "ficType": "Cool Fandom > Cool Stories",
-        "warnings": "Awesome-Overload-warning",
-        "rating": "Fiction C (For cool)",
-        "genres": "Cool/Awesome",
-        "characters": "[Mary Sue, Gary Stu], Larry Blue",
+        "summary": "This is a parody story which tries to use as many tropes as possible.",
+        "series": "CrackFics",
+        "ficType": "Parody",
+        "warnings": "May cause groaning and eye rolling",
+        "rating": "Fiction T",
+        "genres": "Humor/Romance",
+        "characters": "[Gary Stu, Mary Sue], Larry Blue",
         "wordCount": 10003,
         "datePublished": "12/24/15",
         "dateUpdated": "12/26/15",
         "status": "Completed"
     },
     "chapterTitles": {
-        "1": "Lenny",
-        "2": "Banana for scale",
-        "3": "Doge"
+        "1": "A Super! is Born",
+        "2": "Under a Dark!Blue Sky",
+        "3": "Enter the Love Interest"
     },
     "meta": {
         "type": "localstory",
