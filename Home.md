@@ -1,5 +1,5 @@
 # FictionDL
-##### A fan-fiction downloader which tries to be simple, yet flexible.
+##### A fanfiction downloader which tries to be simple, yet flexible.
 
 ## Usage
 **You need Java 8 installed to run FictionDL.**
@@ -15,7 +15,7 @@ For help with the CLI app, run it with the `-?`/`--help` command.
 * Can be run as either a CLI-based app or a GUI-based app
 * Stories are downloaded and saved as ePub files
 * Sites which need it have cookie-based [[login support|Login Support]]
-* The [[local fics|Local Fics]] feature lets you create stories from HTML-formatted text files on your computer
+* The [[local stories|Local Stories]] feature lets you create stories from HTML-formatted text files on your computer
 
 ## [[History and Motivation]]
 

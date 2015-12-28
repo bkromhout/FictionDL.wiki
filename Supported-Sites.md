@@ -14,7 +14,7 @@ As of this time, FictionDL supports downloading stories from the following websi
 
 If you don't see your favorite site here, you can request it by creating an issue with the site name as the title and the `New Site` tag. Include a URL to the site in the description.  
 *Please* ***SEARCH*** through the issues first to make sure there isn't already a request for that site. If there is, you can show your interest by commenting in that issue.  
-Also, please understand that this is, and always will be, a side project of mine. So yes, I absolutely will say no to some sites, especially if they have very few fics on them, or if they aren't *really* a fan-fiction site (e.g., Live Journal or Tumblr).  
+Also, please understand that this is, and always will be, a side project of mine. So yes, I absolutely will say no to some sites, especially if they have very few stories on them, or if they aren't *really* a fanfiction site (e.g., Live Journal or Tumblr).  
 If the site is Harry Potter-related, I'm much more likely to say yes, since this is a personal project first and foremost, and that's my preferred fandom 😉.
 
 If you're Java-savvy, have some experience with HTML manipulation (especially CSS selector strings), and are interested in adding support for a site yourself, see the [[Contributing]] page for more information.  

@@ -1,5 +1,5 @@
 # storyinfo.json
-The `storyinfo.json` file is how FictionDL knows what your local story's details are. It is required to be present in a local fic's folder, and FictionDL will ignore your local fic if it isn't there.
+The `storyinfo.json` file is how FictionDL knows what your local story's details are. It is required to be present in a local story's folder, and FictionDL will ignore your local story if it isn't there.
 
 As the filename implies, the contents are in JSON format.  
 Here's an example of a correctly formatted `storyinfo.json` file:
@@ -7,10 +7,10 @@ Here's an example of a correctly formatted `storyinfo.json` file:
 ```json
 {
     "info": {
-        "title": "Cool Fic Title",
+        "title": "Cool Story Title",
         "author": "CoolAuthor55",
         "url": "http://fakestorysite.fake/coolstorybro",
-        "summary": "This is a cool fic and this cool summary proves that!",
+        "summary": "This is a cool story and this cool summary proves that!",
         "series": "The best series around",
         "ficType": "Cool Fandom > Cool Stories",
         "warnings": "Awesome-Overload-warning",
@@ -28,7 +28,7 @@ Here's an example of a correctly formatted `storyinfo.json` file:
         "3": "Doge"
     },
     "meta": {
-        "type": "dirbook",
+        "type": "localstory",
         "version": 1
     }
 }
@@ -37,7 +37,7 @@ Here's an example of a correctly formatted `storyinfo.json` file:
 ## The Specifics
 Now, while I've tried to keep the structure requirements for `storyinfo.json` files as flexible as possible, here are the things you need to know:
 
-* You **MUST** include the `"meta"` object, with the same contents as shown above! FictionDL will completely refuse to touch your local fic if you do not.
+* You **MUST** include the `"meta"` object, with the same contents as shown above! FictionDL will completely refuse to touch your local story if you do not.
 * You also **MUST** include the `"info"` object, for rather obvious reasons.
 * Within the `"info"` object, you:
     * **MUST** include both the `"title"` and `"author"` strings, and they **must not** be null or empty.
@@ -78,7 +78,7 @@ I've included an empty `storyinfo.json` below for you. As stated above, you must
         "1": null,
     },
     "meta": {
-        "type": "dirbook",
+        "type": "localstory",
         "version": 1
     }
 }

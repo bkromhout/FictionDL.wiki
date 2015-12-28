@@ -1,12 +1,12 @@
-# Local Fics
-FictionDL can generate ePubs from a local folder that contains some specific files in it. This obviously isn't as convenient or easy as simply supplying a URL and telling it to "Go" is, but I'm only one person, and FictionDL most likely doesn't (and won't 😉) support every site you want it to.
+# Local Stories
+FictionDL can generate ePubs from a local folder that contains some specific files in it. This obviously isn't as convenient or easy as simply supplying URLs and telling it to "Go" is, but I'm only one person, and FictionDL most likely doesn't (and won't 😉) support every site you want it to.
 
 So, if there's a story on a site that FictionDL doesn't support, but which you can access the HTML source for, here's how you can go about making it into a nice ePub using FictionDL (Oh, and by the way, see the disclaimer down at the bottom of this page before contacting me please!):
 
 1. Create a folder (let's call it `TestFic`) in the same location as your url input file.
 2. In your url input file add a line like this: `@fdl:dirbook=TestFic`.  
 Note that this line consists of a special bit of text (`@fdl:dirbook=`) followed by the name of the folder that we created (`TestFic`).
-3. You need to have some specific stuff in a local fic folder for FictionDL to create an ePub for you:
+3. You need to have some specific stuff in a local story folder for FictionDL to create an ePub for you:
     * You **must** have a file called `storyinfo.json` (the format of which is shown below)
     * You **must** have a file called `1.html`, which will contain the HTML content that you wish to be used as the content of the first chapter (a bit more detail on this below too)
     * You can also have an arbitrary number of additional chapter files, all of which must be named in in the same `#.html` format
@@ -42,6 +42,6 @@ All that to say, I cannot do the level of cleaning and verification that I do to
 If you're fairly technical and can figure out what, exactly, the issue is with the generated ePub's XHMTL files that is preventing some **modern** ePub reader from reading it correctly, *and* that issue isn't something that is obviously/easily fixable by you changing what you've put in the chapter HTML files, then *maybe* I'll think about adding a fix for it to the basic cleaning routines.
 
 ***TL;DR***  
-In the end, "local fics" are probably what one would call an "advanced feature" given how simple FictionDL is intended to be.  
+In the end, "local stories" are probably what one would call an "advanced feature" given how simple FictionDL is intended to be.  
 If you're having issues with it and are technical enough that you can articulate to me what is wrong, what you have tried to do to fix it, and any other details I may need to attempt to help you, then I *may* be able to help you out.
 If not...sorry 😅. Like I said above, this *is* an "advanced" feature, and I'm only one person.

@@ -6,7 +6,7 @@ I originally created FictionDL as "FictionHuntDL" to download stories off of (su
 
 But of course, I wanted it to do *more*.
 
-It's come a long way from there. It now supports multiple fan-fiction sites, the code structured in a way that is conducive to adding new sites, it has a GUI (though I still prefer the CLI version), and saves stories as ePub files all by itself 😃.
+It's come a long way from there. It now supports multiple fanfiction sites, the code structured in a way that is conducive to adding new sites, it has a GUI (though I still prefer the CLI version), and saves stories as ePub files all by itself 😃.
 
 So while FictionDL started as a little personal project simply meant to help me fuel a guilty pleasure, I've enjoyed developing it, and have used it to learn new things and to increase my knowledge.  
 For example, this project is my first real exploration into the Observer pattern through the use of ReactiveX's  [RxJava](https://github.com/ReactiveX/RxJava). While it's a rather fiddly thing at times, I've come to enjoy using it a lot.  

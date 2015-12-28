@@ -2,7 +2,7 @@
 * [[Supported Sites]]
 * Features
     * [[Login Support]]
-    * [[Local Fics]]
+    * [[Local Stories]]
         * [[storyinfo.json]]
         * [[Chapter HTML Files]]
 * [[History and Motivation]]
