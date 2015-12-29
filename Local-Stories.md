@@ -9,7 +9,7 @@ Note that this line consists of a special bit of text (`@fdl:ls=`) followed by t
 3. You need to have some specific stuff in a local story folder for FictionDL to create an ePub for you:
     * You **must** have a file called `storyinfo.json` (the format of which is shown below)
     * You **must** have a file called `1.html`, which will contain the HTML content that you wish to be used as the content of the first chapter (a bit more detail on this below too)
-    * You can also have an arbitrary number of additional chapter files, all of which must be named in in the same `#.html` format
+    * You can also have an arbitrary number of additional chapter files, all of which must be named in in the same `#.html` format (however, they *must* be numbered sequentially!)
 4. Once you've done all of this, *then* you can run FictionDL. If you did it right, then *hopefully* it should work!
 
 ## The storyinfo.json File
