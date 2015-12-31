@@ -3,7 +3,7 @@ I've done my best to include any tips or common issues (and possible solutions) 
 
 ## Tips
 
-#### Running FictionDL in verbose logging mode<a name="verbose-mode"/>
+#### Running in verbose mode
 If you're going to open an issue, I'd usually appreciate it if you include a copy of your verbose log (and if you don't, I will likely ask you for it anyway 😉).  
 Or, maybe you just like logs, like I do.  
 Either way, here's how to run FictionDL in verbose logging mode:
@@ -35,7 +35,7 @@ Some non-default themes change the HTML structure of a site too much, and I deve
 ### Miscellaneous
 #### Weird log output/FictionDL crashed?!
 It happens, no program is bug-free after all (I try my best though!).  
-Run FictionDL again in [verbose mode](#verbose-mode), then [open an issue here][issue-gen] and be sure to paste a copy of your verbose log output.
+Run FictionDL again in [verbose mode](#Running-in-verbose-mode), then [open an issue here][issue-gen] and be sure to paste a copy of your verbose log output.
 
 [issue-gen]: https://github.com/bkromhout/FictionDL/issues/new
 [issue-broken-story]: https://github.com/bkromhout/FictionDL/issues/new?title=Broken%20Story%20on%20[Site%20name%20here]&body=[Insert%20a%20link%20to%20the%20broken%20story%20here,%20and%20try%20to%20describe%20what%20is%20wrong%20with%20the%20ePub%20that%20FictionDL%20is%20making]&labels=Broken%20Story
