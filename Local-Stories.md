@@ -1,6 +1,8 @@
 # Local Stories
 FictionDL can generate ePubs from a local folder that contains some specific files in it. This obviously isn't as convenient or easy as simply supplying URLs and telling it to "Go" is, but I'm only one person, and FictionDL most likely doesn't (and won't 😉) support every site you want it to.
 
+**Please note that at this time, local stories are a CLI-only feature**!
+
 So, if there's a story on a site that FictionDL doesn't support, but which you can access the HTML source for, here's how you can go about making it into a nice ePub using FictionDL (Oh, and by the way, see the disclaimer down at the bottom of this page before contacting me please!):
 
 1. Create a folder (let's call it `TestFic`) in the same location as your url input file.

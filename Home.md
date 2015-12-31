@@ -21,7 +21,7 @@ For help with the CLI app, run it with the `-?`/`--help` command.
 
 ## Nerd Stuff
 For those who like these kinds of details
-#### Java Libraries
+#### Libraries
 * [JSoup](https://github.com/jhy/jsoup)
 * [RxJava](https://github.com/ReactiveX/RxJava)
 * [OkHttp](https://github.com/square/OkHttp)
