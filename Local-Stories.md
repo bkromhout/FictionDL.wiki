@@ -14,6 +14,8 @@ Note that this line consists of a special bit of text (`@fdl:ls=`) followed by t
     * You can also have an arbitrary number of additional chapter files, all of which must be named in in the same `#.html` format (however, they *must* be numbered sequentially!)
 4. Once you've done all of this, *then* you can run FictionDL. If you did it right, then *hopefully* it should work!
 
+**Tip:** If you have many local story folders, and you don't want to create lots of entries for them all in your input file, just put all of them into a single parent folder (which still must be alongside your input file), then add a single line to your input file prefixed with `@fdl:ls_folder=` followed by that folder's name. FDL will automatically try to treat all of its subfolders as local story folders.
+
 ## The storyinfo.json File
 See the [[storyinfo.json]] page for more information.
 
