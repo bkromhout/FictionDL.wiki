@@ -5,6 +5,7 @@
     * [[Local Stories]]
         * [[storyinfo.json]]
         * [[Chapter HTML Files]]
+    * [[Detail Tags]]
 * [[Tips and Troubleshooting]]
 * [[History and Motivation]]
 * [[Contributing]]

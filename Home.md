@@ -16,6 +16,7 @@ For help with the CLI app, run it with the `-?`/`--help` command.
 * Stories are downloaded and saved as ePub files
 * Sites which need it have cookie-based [[login support|Login Support]]
 * The [[local stories|Local Stories]] feature lets you create stories from HTML-formatted text files on your computer
+* The [[detail tags|Detail Tags]] feature allows you to manually specify (and override) story details in the input file
 
 ## [[History and Motivation]]
 
