@@ -5,11 +5,14 @@ This is how you would use detail tags in the input file:
 ```
 # Provide the story URL as usual...
 https://www.fanfiction.net/s/11596053/1/Harry-Potter-Treasure-Hunter
+
 # Then, provide any number of detail tags on subsequent lines.
 @fdl:title=Custom Title
 @fdl:summary=A really cool story!
-# Not all sites support all of the details which FictionDL does, so you can use this
-# feature to work around that. For example, FanFiction.net doesn't support warning.
+
+# Not all sites support all of the details which FictionDL does,
+# so you can use this feature to work around that.
+# For example, FanFiction.net doesn't support warnings.
 @fdl:warnings=Too awesome for life
 ```
 The resulting ePub will have the custom title, summary, and warnings applied to it.
