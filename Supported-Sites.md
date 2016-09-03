@@ -5,10 +5,11 @@ As of this time, FictionDL supports downloading stories from the following websi
 * [Ao3](http://www.archiveofourown.org)**
 * [FanFiction.net](https://www.fanfiction.net)
 * [FictionHunt](http://www.fictionhunt.com)
+* [Harry Potter FanFiction](http://harrypotterfanfiction.com)
 * [MuggleNet Fanfiction](http://fanfiction.mugglenet.com)\*
 * [SIYE (Sink Into Your Eyes)](http://siye.co.uk)
 * [The Broom Cupboard (NSFW)](http://www.thebroomcupboard.net)\*
-* [Wattpad](https://www.wattpad.com)
+* [Wattpad](https://www.wattpad.com)]
 
 <small>\* FictionDL supports logging in to this site, see [[Login Support]] for more details.  
 \*\* FictionDL doesn't actually scrape and parse the HTML for this site, it just downloads the site-provided ePub file.</small>
